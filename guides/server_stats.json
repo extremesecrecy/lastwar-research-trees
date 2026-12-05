@@ -1,23 +1,23 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "sources": {
     "playerStats": "https://activeplayer.io/last-war-survival/",
     "serverData": "https://cpt-hedge.com/servers"
   },
   "monthlyActivePlayers": {
-    "combined": "~19.2M",
+    "combined": "~18.8M",
     "android": "9.0M - 15.0M",
-    "ios": "5.3M - 9.1M"
+    "ios": "5.0M - 8.6M"
   },
   "dailyActivePlayers": {
     "android": "1.5M - 2.5M",
-    "ios": "1.4M - 2.2M",
-    "androidShare": "1.1x"
+    "ios": "1.3M - 2.1M",
+    "androidShare": "1.2x"
   },
   "downloads": {
     "googlePlay": "100,000,000+",
-    "appStore": "75.7M+",
-    "total": "~175.7M+"
+    "appStore": "71.7M+",
+    "total": "~171.7M+"
   },
   "monthlyTrend": [
     {
@@ -47,26 +47,26 @@
   ],
   "serverLandscape": {
     "totalServers": "2,304",
-    "newest": "#2308 (Day 120)",
-    "oldest": "#3 (Day 1263)"
+    "newest": "#2308 (Day 121)",
+    "oldest": "#3 (Day 1264)"
   },
   "engagement": {
     "androidRate": "16.7%",
     "iosRate": "25.0%",
-    "avgMonthlyGrowth": "--",
-    "peak": "--",
-    "pctOfPeak": "--"
+    "avgMonthlyGrowth": "-3.7%",
+    "peak": "11.5M (January 2026)",
+    "pctOfPeak": "49.1%"
   },
-  "playerStatsAsOf": "November 2, 2026",
+  "playerStatsAsOf": "December 4, 2026",
   "currentPlayers": {
     "android": "310.0K - 760.0K",
-    "ios": "113.5K - 264.8K"
+    "ios": "107.5K - 250.9K"
   },
   "trackedServer": {
     "id": "2013",
     "season": 3,
-    "seasonDay": 12,
-    "serverDay": 356,
+    "seasonDay": 13,
+    "serverDay": 357,
     "postSeason": false,
     "week": 2,
     "nextSeason": 4,
