@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "sources": {
     "playerStats": "https://activeplayer.io/last-war-survival/",
     "serverData": "https://cpt-hedge.com/servers"
@@ -47,8 +47,8 @@
   ],
   "serverLandscape": {
     "totalServers": "2,304",
-    "newest": "#2308 (Day 129)",
-    "oldest": "#3 (Day 1272)"
+    "newest": "#2308 (Day 130)",
+    "oldest": "#3 (Day 1273)"
   },
   "engagement": {
     "androidRate": "16.7%",
@@ -65,10 +65,10 @@
   "trackedServer": {
     "id": "2013",
     "season": 3,
-    "seasonDay": 21,
-    "serverDay": 365,
+    "seasonDay": 22,
+    "serverDay": 366,
     "postSeason": false,
-    "week": 3,
+    "week": 4,
     "nextSeason": 4,
     "nextSeasonStart": "2027-03-22",
     "nextSeasonEstimated": true
